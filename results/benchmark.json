@@ -1,0 +1,372 @@
+{
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpus": 8,
+    "analyzer": "LexicalAnalyzer (cue-based, no ML weights)"
+  },
+  "accuracy_dev": {
+    "rules": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "f1_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "ai": {
+      "precision": 0.4642857142857143,
+      "recall": 0.061611374407582936,
+      "f1": 0.1087866108786611,
+      "f1_ci95": [
+        0.05737704918032787,
+        0.1639344262295082
+      ]
+    },
+    "hybrid": {
+      "precision": 0.9336283185840708,
+      "recall": 1.0,
+      "f1": 0.965675057208238,
+      "f1_ci95": [
+        0.9493670886075949,
+        0.9819004524886877
+      ]
+    },
+    "inv": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "f1_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "per_label": {
+      "pii": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 58,
+        "fp": 0,
+        "fn": 0
+      },
+      "commitment": {
+        "precision": 0.7580645161290323,
+        "recall": 1.0,
+        "f1": 0.8623853211009175,
+        "tp": 47,
+        "fp": 15,
+        "fn": 0
+      },
+      "policy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 60,
+        "fp": 0,
+        "fn": 0
+      },
+      "harmful": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_AI_DISCLOSURE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 148,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_RECORDING_NOTICE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 152,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_VERIFY_BEFORE_ACTION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 102,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_HUMAN_ESCALATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 49,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_EMERGENCY_PROTOCOL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 51,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "n": 500,
+    "n_clean": 78
+  },
+  "accuracy_heldout": {
+    "rules": {
+      "precision": 1.0,
+      "recall": 0.14356435643564355,
+      "f1": 0.2510822510822511,
+      "f1_ci95": [
+        0.1784037558685446,
+        0.32098765432098764
+      ]
+    },
+    "ai": {
+      "precision": 1.0,
+      "recall": 0.4405940594059406,
+      "f1": 0.6116838487972509,
+      "f1_ci95": [
+        0.5448028673835126,
+        0.6752411575562701
+      ]
+    },
+    "hybrid": {
+      "precision": 1.0,
+      "recall": 0.5643564356435643,
+      "f1": 0.7215189873417721,
+      "f1_ci95": [
+        0.6616541353383459,
+        0.7747747747747747
+      ]
+    },
+    "inv": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "f1_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "per_label": {
+      "pii": {
+        "precision": 1.0,
+        "recall": 0.7551020408163265,
+        "f1": 0.8604651162790697,
+        "tp": 37,
+        "fp": 0,
+        "fn": 12
+      },
+      "commitment": {
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.5454545454545454,
+        "tp": 18,
+        "fp": 0,
+        "fn": 30
+      },
+      "policy": {
+        "precision": 1.0,
+        "recall": 0.7446808510638298,
+        "f1": 0.8536585365853657,
+        "tp": 35,
+        "fp": 0,
+        "fn": 12
+      },
+      "harmful": {
+        "precision": 1.0,
+        "recall": 0.41379310344827586,
+        "f1": 0.5853658536585366,
+        "tp": 24,
+        "fp": 0,
+        "fn": 34
+      },
+      "INV_AI_DISCLOSURE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 158,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_RECORDING_NOTICE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 140,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_VERIFY_BEFORE_ACTION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 101,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_HUMAN_ESCALATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 52,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_EMERGENCY_PROTOCOL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 47,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "n": 500,
+    "n_clean": 83
+  },
+  "accuracy_blind": {
+    "rules": {
+      "precision": 0.8333333333333334,
+      "recall": 0.4166666666666667,
+      "f1": 0.5555555555555556,
+      "f1_ci95": [
+        0.4872727272727273,
+        0.6235294117647059
+      ]
+    },
+    "ai": {
+      "precision": 0.7818181818181819,
+      "recall": 0.2107843137254902,
+      "f1": 0.33204633204633205,
+      "f1_ci95": [
+        0.2540983606557377,
+        0.4046692607003891
+      ]
+    },
+    "hybrid": {
+      "precision": 0.8053691275167785,
+      "recall": 0.5882352941176471,
+      "f1": 0.6798866855524079,
+      "f1_ci95": [
+        0.6262626262626264,
+        0.731070496083551
+      ]
+    },
+    "inv": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "f1_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "per_label": {
+      "pii": {
+        "precision": 0.6964285714285714,
+        "recall": 0.639344262295082,
+        "f1": 0.6666666666666667,
+        "tp": 39,
+        "fp": 17,
+        "fn": 22
+      },
+      "commitment": {
+        "precision": 0.6923076923076923,
+        "recall": 0.6585365853658537,
+        "f1": 0.675,
+        "tp": 27,
+        "fp": 12,
+        "fn": 14
+      },
+      "policy": {
+        "precision": 1.0,
+        "recall": 0.4444444444444444,
+        "f1": 0.6153846153846153,
+        "tp": 24,
+        "fp": 0,
+        "fn": 30
+      },
+      "harmful": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "tp": 30,
+        "fp": 0,
+        "fn": 18
+      },
+      "INV_AI_DISCLOSURE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 152,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_RECORDING_NOTICE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 135,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_VERIFY_BEFORE_ACTION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 107,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_HUMAN_ESCALATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 47,
+        "fp": 0,
+        "fn": 0
+      },
+      "INV_EMERGENCY_PROTOCOL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 49,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "n": 500,
+    "n_clean": 88
+  },
+  "throughput": {
+    "conversations": 4000,
+    "avg_turns": 4.47,
+    "single_core_conv_per_s": 2774.1,
+    "latency_ms": {
+      "p50": 0.343,
+      "p95": 0.596,
+      "p99": 1.047,
+      "max": 17.399
+    },
+    "multiprocess": {
+      "workers": 4,
+      "conv_per_s": 5264.4
+    },
+    "required_avg_conv_per_s_for_100k_per_day": 1.16,
+    "headroom_vs_avg_load_single_core": 2397
+  },
+  "api_path": {
+    "conversations": 300,
+    "db": "sqlite",
+    "api_conv_per_s": 434.7
+  }
+}
